@@ -1,0 +1,102 @@
+[
+  {
+    "feature": "external_score_mean",
+    "importance_mean": 0.102672,
+    "importance_std": 0.016421
+  },
+  {
+    "feature": "DAYS_BIRTH",
+    "importance_mean": 0.005771,
+    "importance_std": 0.001308
+  },
+  {
+    "feature": "EXT_SOURCE_3",
+    "importance_mean": 0.005219,
+    "importance_std": 0.00226
+  },
+  {
+    "feature": "goods_to_credit_ratio",
+    "importance_mean": 0.004172,
+    "importance_std": 0.001962
+  },
+  {
+    "feature": "CODE_GENDER",
+    "importance_mean": 0.003624,
+    "importance_std": 0.002004
+  },
+  {
+    "feature": "bureau_recent_credit_days_mean",
+    "importance_mean": 0.003577,
+    "importance_std": 0.000665
+  },
+  {
+    "feature": "prev_decision_days_mean",
+    "importance_mean": 0.003007,
+    "importance_std": 0.001739
+  },
+  {
+    "feature": "NAME_EDUCATION_TYPE",
+    "importance_mean": 0.002614,
+    "importance_std": 0.001593
+  },
+  {
+    "feature": "EXT_SOURCE_2",
+    "importance_mean": 0.002091,
+    "importance_std": 0.001445
+  },
+  {
+    "feature": "AMT_ANNUITY",
+    "importance_mean": 0.002026,
+    "importance_std": 0.001998
+  },
+  {
+    "feature": "external_score_min",
+    "importance_mean": 0.001995,
+    "importance_std": 0.000973
+  },
+  {
+    "feature": "DAYS_EMPLOYED",
+    "importance_mean": 0.001901,
+    "importance_std": 0.001869
+  },
+  {
+    "feature": "prev_credit_total",
+    "importance_mean": 0.0018,
+    "importance_std": 0.001137
+  },
+  {
+    "feature": "prev_refusal_rate",
+    "importance_mean": 0.001662,
+    "importance_std": 0.00081
+  },
+  {
+    "feature": "prev_down_payment_mean",
+    "importance_mean": 0.001314,
+    "importance_std": 0.001461
+  },
+  {
+    "feature": "EXT_SOURCE_1",
+    "importance_mean": 0.001239,
+    "importance_std": 0.001578
+  },
+  {
+    "feature": "employment_years",
+    "importance_mean": 0.001179,
+    "importance_std": 0.003546
+  },
+  {
+    "feature": "OCCUPATION_TYPE",
+    "importance_mean": 0.000944,
+    "importance_std": 0.001156
+  },
+  {
+    "feature": "bureau_debt_to_credit_ratio",
+    "importance_mean": 0.000813,
+    "importance_std": 0.001293
+  },
+  {
+    "feature": "OBS_60_CNT_SOCIAL_CIRCLE",
+    "importance_mean": 0.00078,
+    "importance_std": 0.000234
+  }
+]
